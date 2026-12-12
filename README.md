@@ -3,7 +3,8 @@
 A maze game about drawing the map you escape by. Your lantern is dying;
 the maze is dark, but every corridor you walk inks itself onto your map
 in the sidebar. Find every golden key, unlock the glowing EXIT gate,
-and get out before the light runs out.
+and get out before the light runs out. Six levels, five maze algorithms,
+three difficulties — a full run takes about five minutes.
 
 ## How to play
 
